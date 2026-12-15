@@ -107,14 +107,14 @@ Financial analytics and loan-default classification rebuilt as a reproducible pi
 | Year | Credential | Institution |
 |---|---|---|
 | 2024 — 2026 | **Master of Management** (Financial Management), GPA 3.78/4.00 | PPM School of Management |
-| — | **Bachelor of Forestry Engineering** | Institut Teknologi Bandung |
+| 2019 — 2023 | **Bachelor of Forestry Engineering** | Institut Teknologi Bandung |
 
 **Certifications & professional training**
 
-- **ID/X Partners Ã— Rakamin Academy** — Data Scientist, Project-Based Internship (2023)
-- **Kimia Farma Ã— Rakamin Academy** — Big Data Analytics, Project-Based Internship (2024)
+- **ID/X Partners — Rakamin Academy** — Data Scientist, Project-Based Internship (2023)
+- **Kimia Farma — Rakamin Academy** — Big Data Analytics, Project-Based Internship (2024)
 - **MySkill** — Data Analyst Fullstack Intensive Bootcamp (2023)
-- **Udemy Ã— Maven Analytics** — Microsoft Power BI Desktop for Business Intelligence (2023)
+- **Udemy — Maven Analytics** — Microsoft Power BI Desktop for Business Intelligence (2023)
 
 ---
 
