@@ -10,31 +10,63 @@
 
 ## 01 · Introduction
 
-I'm **Farih Muwaffaq** — a Data Analyst in Jakarta building trusted data systems for commercial intelligence, business decisions, and analytical automation.
+I build trusted data systems for commercial intelligence, business decisions, and analytical automation — turning fragmented commercial and operational data into governed warehouses, semantic definitions, decision dashboards, and reporting that people rely on.
 
-I turn fragmented commercial and operational data into governed, usable systems: modeled warehouses, semantic definitions, decision dashboards, and reporting automation that people can rely on.
-
-- **Positioning:** Data Analyst | Analytics Engineering · Business Intelligence · Data Automation
-- **Tagline:** Data, made decisive.
-- **Website:** [farihmuwaffaq.my.id](https://www.farihmuwaffaq.my.id/)
-- **Based in:** Jakarta, Indonesia · Open to analytics engineering, BI, and data automation conversations
+[Portfolio](https://www.farihmuwaffaq.my.id/) · [LinkedIn](https://www.linkedin.com/in/farihmuwaffaq) · [Email](mailto:farihmuwaffaq@gmail.com) · Jakarta, Indonesia
 
 ---
 
 ## 02 · Selected Systems
 
-| # | System | What it is | Stack |
-|---|---|---|---|
-| 01 | [**Maleo Data Analytics**](https://github.com/farihmuwaffaq/maleo-data-analytics) | End-to-end social-commerce analytics reference: synthetic generator → DuckDB medallion warehouse → 13 quality checks → project analyses → daily insight JSON. 34 pytest tests, 12 demo notebooks. | `Python` `DuckDB` `Streamlit` `SQL` |
-| 02 | [**NEXUS BI Platform**](https://github.com/farihmuwaffaq/nexus-bi-platform) | Governed BI interface over warehouse data: semantic model, parameterized SQL compilation, RBAC + row-level brand/region/channel scope, audit logging. Sanitized showcase. | `Google Apps Script` `BigQuery` `RBAC` `SQL` |
-| 03 | [**Shopee Pricing Tracker**](https://github.com/farihmuwaffaq/shopee-pricing-tracker) | Automated daily NPD pricing snapshot across online and offline channels, SRP compliance and gap analytics. Secrets moved to Apps Script ScriptProperties; fail-closed auth tests. | `Google Apps Script` `Google Sheets` `Python` `Streamlit` |
-| 04 | [**Power BI Stock Model**](https://github.com/farihmuwaffaq/powerbi-stock-model) | BigQuery reporting layer reconciling warehouse, distributor, and modern-trade stock into WOI, alert bands, and action plans. Local DuckDB port with synthetic data + tests. | `BigQuery` `SQL` `Power BI` `DuckDB` |
-| 05 | [**Farih Portfolio**](https://github.com/farihmuwaffaq/farih-portfolio) | Static Astro portfolio with validated content collections, ten case studies, accessibility and link audits, and progressive interaction systems. | `Astro` `TypeScript` `CSS` |
+### 01 — Social Commerce Analytics
 
-**More evidence**
+[![Maleo social-commerce analytics dashboard](./assets/systems/01-maleo.png)](https://github.com/farihmuwaffaq/maleo-data-analytics)
 
-- [**Credit Risk Loan Default Analysis**](https://github.com/farihmuwaffaq/ID-X-Partners-Data-Scientist-Project-Based-Internship) — reproducible synthetic credit-risk pipeline from the ID/X × Rakamin project-based internship: scikit-learn pipeline, ROC-AUC/KS/PR-AUC, risk bands, pytest checks. *Synthetic demo data only.*
-- [Portfolio case studies](https://www.farihmuwaffaq.my.id/work) — ten projects with explicit problem, system, outcome, and evidence boundaries.
+**[maleo-data-analytics](https://github.com/farihmuwaffaq/maleo-data-analytics)** · [Business case](https://www.farihmuwaffaq.my.id/work/analytics-automation)
+
+End-to-end social-commerce analytics reference: synthetic generator → DuckDB bronze/silver/gold warehouse → 13 quality checks → GMV, revenue, CTR, GPM, creative intelligence, and marketing-funnel analysis → interactive BI dashboards and daily insight JSON.
+
+`Python` `DuckDB` `SQL` `Streamlit` — 34 pytest tests, 12 demo notebooks, retry + manifest orchestrator, LLM-output validation.
+
+### 02 — NEXUS Business Intelligence Platform
+
+[![NEXUS governed BI interactive demo](./assets/systems/02-nexus.png)](https://github.com/farihmuwaffaq/nexus-bi-platform)
+
+**[nexus-bi-platform](https://github.com/farihmuwaffaq/nexus-bi-platform)** · [Business case](https://www.farihmuwaffaq.my.id/work/nexus-bi-platform)
+
+Governed BI platform: semantic model/dimension/metric registry, parameterized query compiler, RBAC, row-level brand/channel/region scope, region guard, and audit logging. Includes an offline interactive governed demo with a demonstration-only role switcher.
+
+`Google Apps Script` `BigQuery` `SQLite (demo)` `RBAC` — 9 governance tests, governed-query execution demo.
+
+### 03 — Commercial Pricing Intelligence
+
+[![Shopee pricing tracker dashboard](./assets/systems/03-shopee.png)](https://github.com/farihmuwaffaq/shopee-pricing-tracker)
+
+**[shopee-pricing-tracker](https://github.com/farihmuwaffaq/shopee-pricing-tracker)** · [Business case](https://www.farihmuwaffaq.my.id/work/shopee-pricing-tracker)
+
+Automated daily SKU price snapshots across online and offline channels, with pricing analytics: price gap vs Shopee, deviation against target SRP, channel comparison, anomaly detection, and missing-SKU tracking.
+
+`Google Apps Script` `Google Sheets` `Python` `Streamlit` — fail-closed webhook auth via Script Properties, 6 auth tests, 6 analytics tests.
+
+### 04 — Inventory Intelligence & Stock Health
+
+[![Stock health and weeks-of-inventory dashboard](./assets/systems/04-stock-health.png)](https://github.com/farihmuwaffaq/powerbi-stock-model)
+
+**[powerbi-stock-model](https://github.com/farihmuwaffaq/powerbi-stock-model)** · [Business case](https://www.farihmuwaffaq.my.id/work/stock-health-data-model)
+
+SQL data model reconciling warehouse, distributor, and modern-trade stock into weeks-of-inventory (WOI), stock coverage, alert bands, and explicit inventory risk classification. Local DuckDB port with synthetic data and a Streamlit dashboard.
+
+`BigQuery SQL` `DuckDB` `Power BI` `Streamlit` — 16 regression tests covering WOI parity, fractional/zero demand, stockout, negative stock, missing and duplicate snapshots.
+
+### 05 — Credit Risk & Loan Default Analysis
+
+[![Credit risk ROC curve on synthetic data](./assets/systems/05-credit-risk.png)](https://github.com/farihmuwaffaq/ID-X-Partners-Data-Scientist-Project-Based-Internship)
+
+**[ID-X Partners internship — credit risk analysis](https://github.com/farihmuwaffaq/ID-X-Partners-Data-Scientist-Project-Based-Internship)** · [Business case](https://www.farihmuwaffaq.my.id/work/loan-default-model)
+
+Financial analytics and loan-default classification rebuilt as a reproducible pipeline from the ID/X Partners × Rakamin project-based internship: stratified train/test split, class-imbalance handling, ROC-AUC, KS, PR-AUC, precision/recall/F1, confusion matrix, calibration, threshold analysis, and risk bands. *Synthetic demonstration data only — not for real lending decisions.*
+
+`Python` `pandas` `scikit-learn` `pytest` — 4 pipeline tests.
 
 ---
 
@@ -82,7 +114,7 @@ I turn fragmented commercial and operational data into governed, usable systems:
 - **ID/X Partners × Rakamin Academy** — Data Scientist, Project-Based Internship (2023)
 - **Kimia Farma × Rakamin Academy** — Big Data Analytics, Project-Based Internship (2024)
 - **MySkill** — Data Analyst Fullstack Intensive Bootcamp (2023)
-- **Udemy · Maven Analytics** — Microsoft Power BI Desktop for Business Intelligence (2023)
+- **Udemy × Maven Analytics** — Microsoft Power BI Desktop for Business Intelligence (2023)
 
 ---
 
@@ -93,4 +125,4 @@ I turn fragmented commercial and operational data into governed, usable systems:
 - **Email:** [farihmuwaffaq@gmail.com](mailto:farihmuwaffaq@gmail.com)
 - **GitHub:** [github.com/farihmuwaffaq](https://github.com/farihmuwaffaq)
 
-<sub>Most professional repositories are sanitized showcases. Raw operational data, credentials, customer identifiers, and private infrastructure are intentionally excluded.</sub>
+<sub>Most professional repositories are sanitized showcases. Raw operational data, credentials, customer identifiers, and private infrastructure are intentionally excluded. Screenshots are from local synthetic-data demonstrations.</sub>
