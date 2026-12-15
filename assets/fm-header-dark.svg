@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="FM/ Data Systems Portfolio - Farih Muwaffaq - Data, made decisive.">
+  <rect width="1200" height="300" fill="#0c1210"/>
+  <rect x="24" y="24" width="1152" height="252" rx="28" fill="#111a17" stroke="#22322b" stroke-width="1.5"/>
+  <!-- FM/ monogram -->
+  <g transform="translate(84 78)">
+    <rect width="150" height="144" rx="26" fill="#2fb37f"/>
+    <text x="75" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#fbfcfb" text-anchor="middle" letter-spacing="-2">FM/</text>
+  </g>
+  <!-- decorative signal line (non-data ornament, no implied values) -->
+  <g stroke="#2fb37f" stroke-width="2" opacity="0.55" fill="none">
+    <path d="M84 252 H1116"/>
+  </g>
+  <g fill="#2fb37f" opacity="0.8">
+    <circle cx="84" cy="252" r="4"/><circle cx="180" cy="252" r="3"/><circle cx="300" cy="252" r="3"/><circle cx="456" cy="252" r="4"/>
+  </g>
+  <!-- identity -->
+  <text x="276" y="112" font-family="'Geist', 'Segoe UI', Arial, sans-serif" font-size="52" font-weight="700" fill="#eef3f0" letter-spacing="-1.5">Farih Muwaffaq</text>
+  <text x="278" y="152" font-family="'Geist', 'Segoe UI', Arial, sans-serif" font-size="19" fill="#b7c2bc">Data Analyst | Analytics Engineering &#183; Business Intelligence &#183; Data Automation</text>
+  <text x="278" y="196" font-family="'Geist', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="600" fill="#2fb37f" letter-spacing="0.5">Data, made decisive.</text>
+  <text x="278" y="224" font-family="'Geist Mono', 'Consolas', monospace" font-size="14" fill="#8b978f">Trusted data. Better decisions.</text>
+  <!-- right block: systems tag -->
+  <g transform="translate(930 168)">
+    <rect width="196" height="68" rx="18" fill="#12251e" stroke="#22322b"/>
+    <text x="98" y="28" font-family="'Geist Mono', 'Consolas', monospace" font-size="11" fill="#8b978f" text-anchor="middle" letter-spacing="1.6">FM / DATA SYSTEMS</text>
+    <text x="98" y="50" font-family="'Geist Mono', 'Consolas', monospace" font-size="12" fill="#b7c2bc" text-anchor="middle">farihmuwaffaq.my.id</text>
+  </g>
+</svg>
